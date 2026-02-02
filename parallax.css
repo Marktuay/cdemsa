@@ -1,6 +1,6 @@
 /* Parallax CTA Section */
 .parallax-cta {
-    background-image: url('images/view-male-engineer-work-engineers-day-celebration.jpg');
+    background-image: url('images/curso-operador-de-montacargas.jpeg');
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -10,7 +10,7 @@
 }
 
 .parallax-overlay {
-    background: rgba(0, 50, 100, 0.75); /* Filtro azul sobre la imagen */
+    background: rgba(18, 52, 86, 0.95); /* Aún más opaco */
     padding: 100px 5%;
     width: 100%;
     height: 100%;
@@ -18,10 +18,10 @@
 
 .cta-content-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    max-width: 1200px;
+    grid-template-columns: 1.2fr 1fr; /* Izquierda un poco más ancha para el texto grande */
+    max-width: 1300px;
     margin: 0 auto;
-    gap: 50px;
+    gap: 80px;
     align-items: center;
 }
 
@@ -30,53 +30,63 @@
 }
 
 .red-line-cta {
-    width: 80px;
-    height: 6px;
-    background-color: var(--primary-color);
-    margin-bottom: 25px;
+    width: 100px;
+    height: 8px; /* Un poco más gruesa */
+    background-color: #ff3333; /* Un rojo un poco más encendido para resaltar sobre azul */
+    margin-bottom: 30px;
 }
 
 .cta-left h2 {
-    font-size: 3.5rem;
-    font-weight: 300; /* Letra fina como en el diseño */
-    line-height: 1.1;
-    margin-bottom: 40px;
+    font-size: 5rem; /* Aún más grande */
+    font-weight: 100; /* Ultra fino */
+    letter-spacing: -2px; /* Más apretado */
+    line-height: 1;
+    margin-bottom: 45px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: none; /* Asegurar que no esté heredando uppercase */
 }
 
 .btn-transparent {
-    border: 2px solid var(--primary-color); /* Borde rojo */
+    border: 2px solid #ff3333;
     color: white;
-    padding: 12px 35px;
+    padding: 15px 40px;
     text-transform: uppercase;
     text-decoration: none;
-    font-size: 1rem;
-    transition: background-color 0.3s;
+    font-size: 1.1rem;
+    font-weight: 400;
+    transition: all 0.3s;
     display: inline-block;
 }
 
 .btn-transparent:hover {
-    background-color: var(--primary-color);
+    background-color: #ff3333;
+    color: white;
 }
 
 .cta-right {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 40px;
     text-align: left;
+    padding-left: 20px;
+    border-left: 1px solid rgba(255,255,255,0.1); /* Sutil separación visual */
 }
 
 .upcoming-item h3 {
-    color: var(--primary-color); /* Rojo corporativo */
-    font-size: 1.6rem;
-    font-weight: 800;
-    margin-bottom: 5px;
-    line-height: 1.2;
+    color: #ff3333; /* Rojo consistente con el botón */
+    font-size: 2rem; /* Más grande */
+    font-weight: 900; /* Máximo grosor */
+    margin-bottom: 8px;
+    line-height: 1.1;
     text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
 .upcoming-item p {
-    font-size: 0.95rem;
-    color: #e0e0e0;
+    font-size: 1rem;
+    font-weight: 300;
+    color: #f0f0f0;
+    letter-spacing: 0.5px;
 }
 
 @media (max-width: 768px) {

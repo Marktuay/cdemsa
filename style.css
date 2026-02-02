@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 :root {
     --primary-color: #c01e2d; /* Rojo corporativo */
@@ -590,20 +590,99 @@ footer {
 .close:hover,
 .close:focus {
   color: #bbb;
-  text-deco
-/* Modal Styles */
-.modal {
-  display: none; 
-  positiond (.modal {
-  displa{
-  displl-  position: fixedt  z-index: 2000; 
-
- tail -n 20 /Users/macbookpro/Documents/cdemsa/style.css
- cat >> /Users/macbookpro/Documents/cdemsa/style.css <<EOF
+  text-decoration: none;
+  cursor: pointer;
+}
 
 /* Logo Image Styles */
 .logo-image {
-    max-height: 80px; /* Adjust height to fit header */
+    max-height: 80px;
     width: auto;
     display: block;
+}
+
+/* --- Courses Page Styles --- */
+.page-header {
+    background-color: var(--secondary-color);
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-header h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.courses-section.full-width {
+    padding: 3rem 1rem;
+    background-color: #fff;
+}
+
+.courses-page-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.courses-page-grid .course-card {
+    width: 100%; 
+    flex: none;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.courses-page-grid .course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.courses-page-grid .card-inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.courses-page-grid .course-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Responsive Grid */
+@media (max-width: 1200px) {
+    .courses-page-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .courses-page-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .courses-page-grid {
+        grid-template-columns: 1fr;
+    }
 }
