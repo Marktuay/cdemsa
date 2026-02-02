@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "cat_file",
+			"type": "shell",
+			"command": "/bin/zsh",
+			"args": [
+				"-c",
+				"cat /Users/macbookpro/Documents/cdemsa/carousel.css"
+			],
+			"isBackground": false,
+			"group": "test"
+		}
+	]
+}

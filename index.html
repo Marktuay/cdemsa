@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDEMSA - Centro de Entrenamiento Empresarial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="parallax.css">
+    <link rel="stylesheet" href="carousel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <p>Expertos en Capacitación Industrial y Empresarial | <i class="fas fa-envelope"></i> <a href="mailto:info@cdemsa.com" style="color: inherit;">info@cdemsa.com</a> | <i class="fas fa-phone"></i> <a href="tel:+50222333060" style="color: inherit;">2233-3060</a> | <i class="fas fa-mobile-alt"></i> <a href="tel:+50257715672" style="color: inherit;">5771-5672</a> / <a href="tel:+50257722991" style="color: inherit;">5772-2991</a></p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="main-header">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="CDEMSA" class="logo-image">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#courses">Cursos</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+            <a href="#courses" class="cta-button">Ver Cursos</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <h2>Formación y Desarrollo para su Empresa</h2>
+                <p>Contamos con especialistas en servicios industriales y personal altamente calificado para diseñar soluciones a su medida.</p>
+                <a href="#courses" class="cta-button" style="background-color: var(--accent-color);">Próximos Inicios</a>
+            </div>
+            
+            <div class="hero-right">
+                <div class="hero-form-card">
+                    <h3>Solicitar Información</h3>
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Nombre" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Apellido" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" placeholder="Correo" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Teléfono" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Empresa">
+                            </div>
+                            <div class="form-group">
+                                <select required>
+                                    <option value="" disabled selected>Seleccione un curso</option>
+                                    <option value="evacuacion">Evacuación en Emergencia</option>
+                                    <option value="incendios">Seguridad Contra Incendios</option>
+                                    <option value="ventas">Técnicas de Ventas Virtual</option>
+                                    <option value="wcs">WCS</option>
+                                    <option value="plc">Aspectos Básicos de PLC</option>
+                                    <option value="atencion">Atención al Cliente</option>
+                                    <option value="core">Core Tools</option>
+                                    <option value="liderazgo">El Liderazgo y la Supervisión</option>
+                                    <option value="otros">Otros</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses Section -->
+    <section id="courses" class="courses-section full-width">
+        <h2 class="section-title">Cursos Destacados y Seminarios</h2>
+        
+        <!-- Carousel Row 1 -->
+        <div class="carousel-wrapper">
+            <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <!-- 1 --> <article class="course-card"><div class="card-inner"><img src="images/curos-evacuacion-en-emergencia.jpeg" alt="Evacuación en Emergencia" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Evacuación</h2><h3>En Emergencia</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 2 --> <article class="course-card"><div class="card-inner"><img src="images/curos-seguridad-contra-incendios.jpeg" alt="Seguridad Contra Incendios" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Seguridad</h2><h3>Contra Incendios</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 3 --> <article class="course-card"><div class="card-inner"><img src="images/curos-tecnicas-de-ventas-virtual.jpeg" alt="Técnicas de Ventas Virtual" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Técnicas</h2><h3>De Ventas Virtual</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 4 --> <article class="course-card"><div class="card-inner"><img src="images/curso-WCS.jpeg" alt="WCS" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Curso</h2><h3>WCS</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 5 --> <article class="course-card"><div class="card-inner"><img src="images/curso-aspectos-basicos-de-plc.jpeg" alt="Aspectos Básicos de PLC" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Aspectos Básicos</h2><h3>de PLC</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 6 --> <article class="course-card"><div class="card-inner"><img src="images/curso-atencion-al-cliente.jpeg" alt="Atención al Cliente" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Atención</h2><h3>Al Cliente</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 7 --> <article class="course-card"><div class="card-inner"><img src="images/curso-core-tools.jpeg" alt="Core Tools" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Core</h2><h3>Tools</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 8 --> <article class="course-card"><div class="card-inner"><img src="images/curso-el-liderazgo-y-la-supervision.jpeg" alt="El Liderazgo y la Supervisión" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>El Liderazgo</h2><h3>Y La Supervisión</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 9 --> <article class="course-card"><div class="card-inner"><img src="images/curso-ergonomia-levantamiento manual-de-carga.jpeg" alt="Ergonomía: Levantamiento Manual de Carga" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Ergonomía</h2><h3>Levantamiento Manual</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 10 --> <article class="course-card"><div class="card-inner"><img src="images/curso-inocuidad-de-alimentos.jpeg" alt="Inocuidad de Alimentos" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Inocuidad</h2><h3>De Alimentos</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 11 --> <article class="course-card"><div class="card-inner"><img src="images/curso-operacion-segura-en-generadores-de-vapor.jpeg" alt="Operación Segura en Generadores de Vapor" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Operación Segura</h2><h3>Generadores de Vapor</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 12 --> <article class="course-card"><div class="card-inner"><img src="images/curso-operador-de-montacargas.jpeg" alt="Operador de Montacargas" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Operador</h2><h3>De Montacargas</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 13 --> <article class="course-card"><div class="card-inner"><img src="images/curso-seguridad-en-espacios-confinados.jpeg" alt="Seguridad en Espacios Confinados" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Seguridad</h2><h3>Espacios Confinados</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 14 --> <article class="course-card"><div class="card-inner"><img src="images/curso-tecnicas-de-primeros-auxilios.jpeg" alt="Técnicas de Primeros Auxilios" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Técnicas</h2><h3>Primeros Auxilios</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 15 --> <article class="course-card"><div class="card-inner"><img src="images/curso-trabajo-en-caliente.jpeg" alt="Trabajo en Caliente" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Trabajo</h2><h3>En Caliente</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                    <!-- 16 --> <article class="course-card"><div class="card-inner"><img src="images/seminario-NFPA 70E.jpeg" alt="Seminario NFPA 70E" class="course-image"><div class="course-content"><div class="course-title"><a href="#"><h2>Seminario</h2><h3>NFPA 70E</h3></a></div><a href="#" class="btn-course">Ver Más</a></div></div></article>
+                </div>
+            </div>
+            <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="courses-section" style="background-color: #fff;">
+        <h2 class="section-title" style="text-align: left; margin-bottom: 10px; color: #333; font-weight: 700;">Bienvenidos a Nuestro Sitio</h2>
+        <p style="font-size: 2rem; color: #666; margin-bottom: 50px; font-weight: 300;">Servicios que ofrecemos</p>
+        
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <i class="fas fa-cogs service-icon"></i>
+                <h3 class="service-title">Asesoría Industrial</h3>
+                <p class="service-desc">Contamos con especialista en servicios industriales para optimizar sus procesos y mejorar la eficiencia operativa.</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <i class="fas fa-chalkboard-teacher service-icon"></i>
+                <h3 class="service-title">Capacitaciones</h3>
+                <p class="service-desc">Contamos con el personal altamente calificado para diseñar, identificar y elaborar programas de formación a medida.</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <i class="fas fa-users service-icon"></i>
+                <h3 class="service-title">Seminarios abiertos</h3>
+                <p class="service-desc">Consisten en la participación de diferentes empresas interesados en un mismo tema de actualidad y relevancia.</p>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <i class="fas fa-handshake service-icon"></i>
+                <h3 class="service-title">Seminarios cerrados</h3>
+                <p class="service-desc">Impartidos a personal de una empresa en particular, de acuerdo a las necesidades especificas de la empresa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stat-item">
+            <h3>5000+</h3>
+            <p>Proyectos Realizados</p>
+        </div>
+        <div class="stat-item">
+            <h3>2400+</h3>
+            <p>Clientes Felices</p>
+        </div>
+        <div class="stat-item">
+            <h3>20+</h3>
+            <p>Años de Experiencia</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="courses-section" style="background-color: #f9f9f9; text-align: center;">
+        <h2 class="section-title">Sobre Nosotros</h2>
+        <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: #555;">
+            Nuestro principal objetivo es contribuir con la formación y el desarrollo de los colaboradores de las organizaciones proporcionándoles herramientas, metodologías y técnicas pedagógicas que aportan en el crecimiento y habilidades de los colaboradores calificados.
+            <br><br>
+            Nuestro centro se caracteriza por ser eficiente, responsable, con atención personalizada y calidez.
+        </p>
+    </section>
+
+
+
+    <!-- Parallax CTA Section -->
+    <section class="parallax-cta">
+        <div class="parallax-overlay">
+            <div class="cta-content-grid">
+                <div class="cta-left">
+                    <div class="red-line-cta"></div>
+                    <h2>Inicie Hoy<br>Contáctenos<br>Será un placer<br>escucharle</h2>
+                    <a href="#contact" class="btn-transparent">Comience Hoy</a>
+                </div>
+                <div class="cta-right">
+                    <div class="upcoming-item">
+                        <h3>SEGURIDAD CONTRA<br>INCENDIOS</h3>
+                        <p>Local: CDEM</p>
+                    </div>
+                    <div class="upcoming-item">
+                        <h3>OPERACIÓN SEGURA EN<br>GENERADORES DE VAPOR</h3>
+                        <p>Duración: 8 Hrs</p>
+                    </div>
+                    <div class="upcoming-item">
+                        <h3>OPERADOR DE<br>MONTACARGAS</h3>
+                        <p>Local: CDEM, Duración: 16 Hrs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>CDEMSA</h4>
+                <p>Centro de Entrenamiento Empresarial S.A.</p>
+                <p>Proporcionamos servicios de alto nivel a través de profesionales altamente calificados.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#about">Sobre Nosotros</a></li>
+                    <li><a href="#courses">Cursos</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contacto</h4>
+                <p>Síguenos en nuestras redes:</p>
+                <div style="margin-top: 10px;">
+                    <a href="https://www.facebook.com/centrodeentrenamientoempresarial/" style="color: white; margin-right: 15px; font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color: white; margin-right: 15px; font-size: 1.5rem;"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Centro de Entrenamiento Empresarial S.A. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
